@@ -56,14 +56,6 @@ vite.config.js
 vercel.json
 ```
 
-### Editing content
-
-Edit the relevant `public/content-*.js` file. Each page is registered as
-`window.DOCS.pages["page-id"] = { title, section, description, body }` where `body`
-is an HTML string. Sidebar order is defined by `window.DOCS.nav` in `content-core.js`.
-
-## Notes
-
 - `AI-DPI Middleware Docs.dc.html`, `.thumbnail`, and `design-screenshots/` are the
   original claude-design source/preview artifacts. They are not part of the build and
   can be removed once you no longer need them as reference.
