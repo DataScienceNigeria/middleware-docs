@@ -55,7 +55,3 @@ public/
 vite.config.js
 vercel.json
 ```
-
-- `AI-DPI Middleware Docs.dc.html`, `.thumbnail`, and `design-screenshots/` are the
-  original claude-design source/preview artifacts. They are not part of the build and
-  can be removed once you no longer need them as reference.
